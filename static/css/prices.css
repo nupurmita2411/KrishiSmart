@@ -1,0 +1,11 @@
+/* Market prices page */
+/* ---------- prices ---------- */
+.filters { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.filters .field { margin: 0; flex: 1; min-width: 180px; }
+.hilo { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.hilo div { flex: 1; min-width: 200px; background: var(--paper); border: 2px solid var(--line); border-radius: var(--radius); padding: .9rem 1.1rem; }
+.hilo b { font-family: var(--head); font-size: 1.7rem; display: block; }
+.hilo .low { border-left: 8px solid var(--leaf); }
+.hilo .high { border-left: 8px solid var(--marigold); }
+
+
