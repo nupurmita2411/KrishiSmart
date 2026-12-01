@@ -1,0 +1,11 @@
+/* Admin dashboard */
+/* ---------- admin ---------- */
+.subtabs { display: flex; gap: .5rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
+.subtabs button { border: 2px solid var(--line); background: var(--paper); border-radius: 999px; padding: .45rem 1.1rem; cursor: pointer; font-weight: 700; color: var(--muted); }
+.subtabs button.active { background: var(--paddy); border-color: var(--paddy); color: #fff; }
+.formrow { display: flex; gap: .8rem; flex-wrap: wrap; align-items: flex-end; margin-bottom: 1.4rem; }
+.formrow .field { margin: 0; flex: 1; min-width: 140px; }
+.dcard { background: var(--paper); border: 2px solid var(--line); border-radius: var(--radius); padding: 1.1rem; margin-bottom: 1rem; }
+.dcard small { color: var(--muted); }
+
+
